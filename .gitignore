@@ -1,0 +1,55 @@
+# =========================
+# Node.js
+# =========================
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Environment variables (MUST be hidden!)
+.env
+.env.local
+.env.development
+.env.production
+
+# Logs
+logs/
+*.log
+*.log.*
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Build output
+dist/
+build/
+.cache/
+.tmp/
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Static uploads (optional)
+uploads/
+public/uploads/
+
+# Database dumps / sensitive SQL files
+*.sql
+*.sqlite
+*.db
+
+# Local environment files
+.env.*
+!.env.example
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
